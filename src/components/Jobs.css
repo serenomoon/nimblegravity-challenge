@@ -1,0 +1,66 @@
+.jobs {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 30px;
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.jobs-component {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.jobs-component h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: rgba(24, 24, 24, 0.904);
+}
+
+.jobs-component input {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+    background: rgba(34, 34, 34, 0.123);
+    color: rgba(24, 24, 24, 0.904);
+    transition: 0.2s ease;
+}
+
+.jobs-component input:focus {
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+
+.jobs-component input::placeholder {
+    color: rgba(44, 44, 44, 0.5);
+}
+
+.jobs-component button {
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    font-size: 0.95rem;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+.jobs-component button:hover {
+    transform: scale(1.02);
+}
+
+.error {
+    color: red;
+}
+
+
